@@ -1,3 +1,5 @@
+**Italiano** · [English](methodology.md)
+
 # La metodologia in dettaglio
 
 Questo documento approfondisce il metodo **modernLegacy** descritto nel

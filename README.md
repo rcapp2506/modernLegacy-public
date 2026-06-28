@@ -1,3 +1,5 @@
+**Italiano** · [English](README.en.md)
+
 # modernLegacy — Modernizzazione mainframe assistita da AI
 
 **modernLegacy** è un metodo industriale per migrare applicazioni legacy z/OS
